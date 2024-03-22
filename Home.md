@@ -66,10 +66,10 @@ https://gitlab.com/Echo_87150/activity/-/raw/main/BC_Cloth2.user.js      // 新�
   ![](https://emdsa2.github.io/-mod/ck/新的服装槽位.png)  
 
 ## 完整的裙子！  
-  床的话是两个道具 "床左边" 和 "床右边"  
-  ![](https://emdsa2.github.io/-mod/ck/双人床.png)  
-  两位玩家分别装备 "床左边" 和 "床右边"  
-  装备了 "床右边" 的玩家点击 "床左边" 玩家的手臂会多一个动作 "躺上去"  
-  ![](https://emdsa2.github.io/-mod/ck/新的服装槽位.png)  
-  另一个是 "鞍" 和 "缰绳" ，交互动作在 腰部 会多一个 "骑上去"
+  床的话是两个道具 "床左边" 和 "床右边"    
+  ![](https://emdsa2.github.io/-mod/ck/双人床.png)   
+  两位玩家分别装备 "床左边" 和 "床右边"   
+  装备了 "床右边" 的玩家点击 "床左边" 玩家的手臂会多一个动作 "躺上去"    
+  ![](https://emdsa2.github.io/-mod/ck/双人床使用.png)  
+  另一个是 "鞍" 和 "缰绳" ，交互动作在 腰部 会多一个 "骑上去"  
   ![](https://emdsa2.github.io/-mod/ck/乘骑.png)  
