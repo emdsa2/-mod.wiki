@@ -47,3 +47,12 @@ https://gitlab.com/Echo_87150/activity/-/raw/main/BC_Cloth2.user.js      // 新�
 - 添加了 BCX、LSCG、MBS、BCAR+ 的中文翻译  
   这个只会在登录时选择中文或台湾的时候才会调用这些翻译  
   哪些地方翻译错误或者漏翻了可以在 https://discord.gg/XkPaAB7F6k 提出来
+
+## 右半边裙子的内容...
+- 扩大了画布
+
+- 增加了一些衣服和一些道具具体可以在 https://discord.gg/XkPaAB7F6k 查看  
+  ![](https://emdsa2.github.io/-mod/ck/道具.png)  
+
+- 重绘了身体  
+  ![](https://emdsa2.github.io/-mod/ck/皮肤修改.png)  
