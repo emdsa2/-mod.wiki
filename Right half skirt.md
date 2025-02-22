@@ -25,15 +25,15 @@ Note: This can only be seen by those with the plugin installed
 
 ## 音乐播放器 / Music player
 
-可以在房间的音乐中可以使用第三方音乐供应商。
+可以在房间的音乐中可以使用第三方音乐供应商。  
 May use third-party music providers in the room's background music setting
 
 ![](https://emdsa2.github.io/-mod/wiki/music_setting.png)
 
-你仍然需要打开房间自定义才会播放音乐，这会尊重你的选择和设置。
+你仍然需要打开房间自定义才会播放音乐，这会尊重你的选择和设置。  
 You still need to turn on the room customization to play music, which will respect your choice and settings.
 
-使用的播放器框架支持如下供应商：
+使用的播放器框架支持如下供应商：  
 The player framework supports the following providers:
 
 | Provider   | Link                           |
@@ -42,7 +42,7 @@ The player framework supports the following providers:
 | QQ音乐     | [链接](https://y.qq.com/)      |
 | 虾米音乐   | [链接](https://www.xiami.com/) |
 
-注意版权音乐不一定被支持，这取决于供应商的限制。
+注意版权音乐不一定被支持，这取决于供应商的限制。  
 Note that copyrighted music may not be supported, depending on the provider's restrictions.
 
 ## 新增物品列表 / New item list

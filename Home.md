@@ -14,10 +14,12 @@ There are mainly two mods here
 
 After installing **动作拓展**, you should see a left half skirt icon in the top right corner of the character when entering the room.    
 在安装了**动作拓展**后，进入房间内应该能看见角色右上角有一个左半边的裙子。
+
 ![](https://emdsa2.github.io/-mod/wiki/动作拓展.png)      
 
 After installing **服装拓展**, you should see a left half skirt icon in the top right corner of the character when entering the room.    
 在安装了**服装拓展**后，进入房间内应该能看见角色右上角有一个右半边的裙子。
+
 ![](https://emdsa2.github.io/-mod/wiki/服装拓展.png)   
 
 If both are installed, you will see a complete skirt icon on the top of the character's head.   
