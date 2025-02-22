@@ -37,9 +37,9 @@ Added conversation translation
 举例而言，你可以使用"未来耳机"制作一件物品。并在描述里写上引号括起来的语言缩写，例如 "zh"。
 For example, you can make an item, use "futuristic headphones". And write the language abbreviation in quotes in the description, such as "zh".
 
-::: info
-翻译使用googleapi翻译，因此你可以使用任何语言缩写 (例如"en-US"、"sat-Latn") ，只要google支持。
-:::
+> [!TIP]
+> 翻译使用googleapi翻译，因此你可以使用任何语言缩写 (例如"en-US"、"sat-Latn") ，只要google支持。
+
 
 翻译收到的消息时，会额外显示一遍翻译后的文本，并使用📞标记。
 When translate receiving messages, the translated text will be displayed again, and marked with 📞.
@@ -54,13 +54,14 @@ In addition, there are some items other than "futuristic headphones" that can be
 
 ### 翻译自己说的话 / Translate What Oneself Said
 
-你可以使用"兔兔布偶"制作一件物品。并在描述里写上引号括起来的语言缩写，例如 "zh"。
+你可以使用"兔兔布偶"制作一件物品。并在描述里写上引号括起来的语言缩写，例如 "zh"。  
 You can make an item, use "rabbit doll". And write the language abbreviation in quotes in the description, such as "zh".
 
-翻译自己说的话时，会额外发送一次聊天消息，并使用🔊标记。
+翻译自己说的话时，会额外发送一次聊天消息，并使用🔊标记。  
 When translate what oneself said, the translated text will be sent again as a chat message, and marked with 🔊.
 
-这个消息会发送到聊天室内，所有人都能看见。
+这个消息会发送到聊天室内，所有人都能看见。  
+This message will be sent to the chat room, and everyone can see it.
 
 除了"兔兔布偶"外，"泰迪熊套装"，"狐狸布偶"，"土豆"，"石头"，"手机"等道具也是可以使用的。
 In addition to "rabbit doll", "teddy bear", "fox doll", "potato", "stone", "mobile phone" and other items can also be used.
