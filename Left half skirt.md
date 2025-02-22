@@ -10,7 +10,7 @@ For example, wearing "cat pawless gloves" on hands will have more scratching act
 Wearing "tentacles" will have some touch actions.    
 
 身处"重型狗窝"会有一些额外的动作   
-Being in a "heavy dog ​​kennel" will have some additional actions.    
+Being in a "heavy dog kennel" will have some additional actions.    
 
 身上有尾巴会有摇尾巴的动作。
 Having a tail will have a tail wagging action .  
@@ -39,6 +39,7 @@ For example, you can make an item, use "futuristic headphones". And write the la
 
 > [!TIP]
 > 翻译使用googleapi翻译，因此你可以使用任何语言缩写 (例如"en-US"、"sat-Latn") ，只要google支持。
+> The translation uses googleapi translation, so you can use any language abbreviation (such as "en-US", "sat-Latn"), as long as google supports it.
 
 
 翻译收到的消息时，会额外显示一遍翻译后的文本，并使用📞标记。
