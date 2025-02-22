@@ -4,7 +4,7 @@
 床的话是两个道具 "床左边" 和 "床右边"   
 For beds, there are two props, "床左边" and "床右边"     
 
-![](images/双人床.png)    
+![](https://emdsa2.github.io/-mod/wiki/双人床.png)    
 
 你可以对装备了 "床" (原版) 或者装备了 "床左边" 的玩家的躯干进行交互，会有一个 "躺上去" 的动作。
 You can interact with the torso of a player equipped with "bed" (original) or "Left Side of Bed", and there will be a "lie down" action.
@@ -12,7 +12,7 @@ You can interact with the torso of a player equipped with "bed" (original) or "L
 之后，你和对方会分别装备 "床左边" 和 "床右边"，并且你们会被自动拉到一起。
 After that, you and the other person will equip "Left Side of Bed" and "Right Side of Bed" respectively, and you will be automatically pulled together.
 
-![](images/双人床使用.png)    
+![](https://emdsa2.github.io/-mod/wiki/双人床使用.png)    
 
 移除 "床左边" 或者 "床右边" 物品会让你们分开。
 By removing "Right Side of Bed" or "Right Side of Bed", you will be separated.

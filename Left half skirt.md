@@ -23,7 +23,7 @@ Added embedded link sharing, currently only supports bilibili, NetEase Cloud Mus
 在房间内输入 "分享/ 链接" 可以查看使用说明，像这样   
 Enter "分享/ 链接" in the room to view the usage instructions, like this   
 
-![](images/嵌入链接.png)  
+![](https://emdsa2.github.io/-mod/wiki/嵌入链接.png)  
 
 ## 对话翻译 / Conversation Translation
 
@@ -32,7 +32,7 @@ Added conversation translation
 
 ### 翻译收到的消息 / Translate Receiving Messages
 
-![](images/耳机翻译.png) 
+![](https://emdsa2.github.io/-mod/wiki/耳机翻译.png) 
 
 举例而言，你可以使用"未来耳机"制作一件物品。并在描述里写上引号括起来的语言缩写，例如 "zh"。
 For example, you can make an item, use "futuristic headphones". And write the language abbreviation in quotes in the description, such as "zh".
@@ -44,7 +44,7 @@ For example, you can make an item, use "futuristic headphones". And write the la
 翻译收到的消息时，会额外显示一遍翻译后的文本，并使用📞标记。
 When translate receiving messages, the translated text will be displayed again, and marked with 📞.
 
-![](images/翻译耳机2.png)   
+![](https://emdsa2.github.io/-mod/wiki/翻译耳机2.png)   
 
 这个消息只有自己能看见，不会发送到聊天室内。
 This message can only be seen by oneself and will not be sent to the chat room.
@@ -84,4 +84,4 @@ If there are translation errors or omissions, you can raise them [here](https://
 设置 - 扩展组件设置 - 动作拓展设置   
 Settings - Extensions - Action Settings   
 
-![](images/动作拓展设置.png)   
+![](https://emdsa2.github.io/-mod/wiki/动作拓展设置.png)   

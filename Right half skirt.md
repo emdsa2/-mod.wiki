@@ -4,31 +4,31 @@
 
 除了在房间内看到右上角有一个右半边裙子的图标外。在登录界面中，如果你看到每个随机角色的头顶上都有一个汉堡包，那么插件就加载成功了。
 
-![](images/login_hamburger.png)
+![](https://emdsa2.github.io/-mod/wiki/login_hamburger.png)
 
 在加载成功之后再登录，可以避免插件的衣服丢失。
 
 ## 增加了一些衣服和一些道具 / Added some clothes and items
  
-![](images/道具.png)  
+![](https://emdsa2.github.io/-mod/wiki/道具.png)  
 
 ## 重绘身体 / Redrew the body
 
-![](images/皮肤修改.png)   
+![](https://emdsa2.github.io/-mod/wiki/皮肤修改.png)   
 
 ## 额外的服装槽位 / Additional clothing slots
 
 注意：这个只能装了插件的相互看见
 Note: This can only be seen by those with the plugin installed
 
-![](images/新的服装槽位.png)  
+![](https://emdsa2.github.io/-mod/wiki/新的服装槽位.png)  
 
-## 音乐播放器
+## 音乐播放器 / Music player
 
 可以在房间的音乐中可以使用第三方音乐供应商。
 May use third-party music providers in the room's background music setting
 
-![](images/music_setting.png)
+![](https://emdsa2.github.io/-mod/wiki/music_setting.png)
 
 你仍然需要打开房间自定义才会播放音乐，这会尊重你的选择和设置。
 You still need to turn on the room customization to play music, which will respect your choice and settings.
