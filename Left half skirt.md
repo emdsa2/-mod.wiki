@@ -34,12 +34,13 @@ Added conversation translation
 
 ![](https://emdsa2.github.io/-mod/wiki/耳机翻译.png) 
 
-举例而言，你可以使用"未来耳机"制作一件物品。并在描述里写上引号括起来的语言缩写，例如 "zh"。
-For example, you can make an item, use "futuristic headphones". And write the language abbreviation in quotes in the description, such as "zh".
+举例而言，你可以使用"未来耳机"制作一件物品。并在描述里写上方括号括起来的语言缩写，例如 `[zh]`。
+For example, you can make an item using "futuristic headphones". And write the language abbreviation in square brackets in the description, such as `[zh]`.
+
 
 > [!TIP]
-> 翻译使用googleapi翻译，因此你可以使用任何语言缩写 (例如"en-US"、"sat-Latn") ，只要google支持。
-> The translation uses googleapi translation, so you can use any language abbreviation (such as "en-US", "sat-Latn"), as long as google supports it.
+> 翻译使用googleapi翻译，因此你可以使用任何语言缩写 (例如`[en-US]`、`[sat-Latn]`) ，只要google支持。
+> The translation uses googleapi translation, so you can use any language abbreviation (such as `[en-US]`, `[sat-Latn]`), as long as google supports it.
 
 
 翻译收到的消息时，会额外显示一遍翻译后的文本，并使用📞标记。
