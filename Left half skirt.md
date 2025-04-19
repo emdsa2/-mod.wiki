@@ -84,19 +84,26 @@ Other usable items include: **"teddy bear suit"**, **"fox doll"**, **"potato"**,
 
 ---
 
-## 界面翻译 / UI Translation
+## 侵入式界面翻译 / Invasive GUI Translation
 
 - 添加了 FUSAM、BCX、LSCG、MBS、BCAR+ 的中文翻译。  
   Added Chinese translations for FUSAM, BCX, LSCG, MBS, BCAR+.
+  - 由于这些插件本身并没有i18n支持的设计，所以只能通过覆盖原有的文本来实现。  
+    Since these plugins themselves are not designed with i18n support, they can only be achieved by hook related GUI and overriding the original text.
 
 - 仅在登录时选择中文或台湾地区时启用这些翻译。  
   These translations will only be enabled when Chinese or Taiwanese is selected at login.
+  - 如果翻译没有启动，你甚至不会加载相关js脚本！不用担心这会影响性能！
+    If the translation is not enabled, you won't even load the related js script! Don't worry, this won't affect performance if not activated!
 
 - 如果发现翻译错误或遗漏，可以在以下渠道反馈：  
   If you find translation errors or omissions, you can report them via:
 
   - [Discord](https://discord.gg/XkPaAB7F6k)  
-  - [GitHub Issues](https://github.com/emdsa2/-mod/issues)
+  - [GitHub Issues](https://github.com/SugarChain-Studio/echo-activity-ext/issues)
+
+- 如果你是插件作者，希望我们帮你提供相关翻译支持，也可以通过上面的渠道联系我们。
+  If you are a plugin author and would like us to provide translation support, you can also contact us through these channels.
 
 ---
 
