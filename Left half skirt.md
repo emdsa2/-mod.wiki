@@ -46,6 +46,11 @@ Added conversation translation.
 
 ![](https://emdsa2.github.io/-mod/wiki/耳机翻译.png) 
 
+在做好制作物品后，使用物品时，物品的信息提示中会有额外一条表示这个物品具有的功能。  
+When the craft item is ready, before you use it, the item information prompt will have an extra line indicating the function of this item.
+
+![](https://emdsa2.github.io/-mod/wiki/dcd19767-7da8-4d95-ba26-39b801e1e33a.png) 
+
 > **提示 / Tip**  
 > 翻译使用 Google API，因此可以使用任何 Google 支持的语言缩写（例如 `[en-US]`、`[sat-Latn]`）。  
 > The translation uses Google API, so you can use any language abbreviation supported by Google (e.g., `[en-US]`, `[sat-Latn]`).
