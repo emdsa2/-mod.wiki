@@ -13,6 +13,10 @@ After that, you and the other person will equip "Left Side of Bed" and "Right Si
 移除 "床左边" 或者 "床右边" 物品会让你们分开。  
 By removing "Right Side of Bed" or "Right Side of Bed", you will be separated.
 
+
+- 2025-08-03 更新了一个“拉到床上”动作，现在你可以将你的恋人或者顺从者拉到你所在的床上。这个动作位于躯干。
+    Updated with a "Pull onto Bed" action, allowing you to pull your lover or submissive onto the bed you are on. This action is located in the torso slot.
+
 ## 乘骑 / Ride On
 
 你可以对自己装备"缰绳"，对另一个人装备"鞍"。这两个物品都在躯干部位。这时，在对方的躯干部位会增加一个 "骑上去" 的动作。  
@@ -37,3 +41,33 @@ This will pull the other person to your side. And add a "Pulled Leash" item in y
 移除 “拉紧的牵绳” 物品会让对方离开你的身边。  
 Removing the "Pulled Leash" item will make the other person leave your side.
 
+- 2025-08-15 “拉紧的牵绳” 物品调整到 `ItemMisc`（左上角）位置，这个格子需要空着或者是 “拉紧的牵绳” 才能使用此动作。
+   Updated the "Pulled Leash" item to the `ItemMisc` (top left) position, which requires this slot to be empty or contain the "Pulled Leash" in order to use this action.
+
+## 背起 / Carry on the back
+
+如果某个人被装在麻袋里，你可以将他们背在背上。   
+If someone is in a sack, you can carry them on your back.
+
+麻袋是一个位于ItemDevices（右下角）格子中的物品。  
+The burlap sack is an item located in the ItemDevices (bottom right) slot.
+
+这会让对方出现在你的背后，跟随你在房间之间移动（如同拉住牵绳）。并且你的角色的 ItemMisc（左上角）格子会被添加一个 “背着的麻袋” 物品。  
+This will make the other person appear behind you, following you as you move between rooms (as if holding a leash). And your character's ItemMisc (top left) slot will have a "Carried Burlap Sack" item added to it.
+
+移除麻袋物品、或者移除背着的麻袋物品，会让对方离开你的背后。  
+Removing the burlap sack item or the "Carried Burlap Sack" item will make the other person leave your back.
+
+## 抓住推车 / Grab the Trolley
+
+如果某个人在推车上，你可以抓住推车，推动他们。  
+If someone is on the trolley, you can grab the trolley and push them.
+
+推车是一个位于ItemDevices（右下角）格子中的物品。  
+The trolley is an item located in the ItemDevices (bottom right) slot.
+
+你会出现在对方的身后，像是在推动对方。对方会跟随你在房间之间移动（如同拉住牵绳）。并且你的角色的 ItemMisc（左上角）格子会被添加一个 “抓住的推车” 物品。  
+You will appear behind the other person, as if pushing them. The other person will follow you as you move between rooms (as if holding a leash). And your character's ItemMisc (top left) slot will have a "Grabbed Trolley" item added to it.
+
+移除 “抓住的推车” 物品会让对方离开你的身后。  
+Removing the "Grabbed Trolley" item will make the other person leave your back.
