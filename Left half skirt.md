@@ -17,6 +17,60 @@ Added many actions, counted, seems to have 129 of them 🤔
 
 ---
 
+## 互动动作 / Interactive Actions
+
+### 食物相关 / Food Related
+
+你可以将嘴里的 棒棒糖、烤鱼、鸡腿、煎包、蛋糕卷 等食物吃掉。  
+You can eat food such as lollipops, grilled fish, chicken legs, fried buns, and cake rolls in your mouth.
+
+吃掉食物会填充肚子，在吃饱之后就不能继续吃了。  
+Eating food will fill your stomach, and you can't continue eating after you're full.
+
+肚子的填满程度会自然降低，大概需要10分钟，你的肚子就会从饱变成空的。  
+The fullness of your stomach will naturally decrease, and it takes about 10 minutes for your stomach to go from full to empty.
+
+此外，你可以将其他人嘴里的食物咬到自己的嘴里。  
+In addition, you can bite food from other people's mouths into your own.
+
+你也可以把嘴里的食物喂到其他人嘴里。  
+You can also feed food from your mouth to other people's mouths.
+
+你也可以把手里的食物塞进别人的嘴里。  
+You can also stuff food from your hands into other people's mouths.
+
+### “食物”相关 / "Food" Related
+
+你可以舔干净对方身体部位的溅射液体。  
+You can lick off splattered liquids from other people's body parts.
+
+此动作包括脸、胸口、肚子等多个部位，对应溅射液体的多个位置。  
+This action includes multiple body parts such as face, chest, and stomach, corresponding to splattered liquids in various locations.
+
+如此舔掉液体会移除对应位置的溅射液体展示，并且会稍微让肚子更填满一些。  
+Licking off the liquid in this way will remove the splattered liquid display from the corresponding position and will slightly fill the stomach more.
+
+### 剪刀相关 / Scissors Related
+
+你可以用剪刀移除对方穿着的衣物。  
+You can use scissors to remove the clothing worn by others.
+
+动作位置与衣物对照关系如下：  
+The correspondence between action positions and clothing is as follows:
+
+| 位置 | body slot | 衣物       | cloth      |
+| ---- | --------- | ---------- | ---------- |
+| 头部 | head      | 帽子       | hat        |
+| 嘴部 | mouth     | 面具       | mask       |
+| 躯干 | torso     | 上衣       | cloth      |
+| 大腿 | legs      | 下衣       | bottom     |
+| 手臂 | arms      | 手套       | gloves     |
+| 胸部 | chest     | 文胸、束腰 | bra/corset |
+| 脚踝 | ankles    | 袜子       | socks      |
+| 脚   | feet      | 鞋子       | shoes      |
+
+---
+
 ## 链接分享 / Link Sharing
 
 添加了嵌入链接分享，目前支持以下平台：  
