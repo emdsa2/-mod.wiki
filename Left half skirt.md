@@ -30,18 +30,18 @@ Eating food will fill your stomach, and you can't continue eating after you're f
 肚子的填满程度会自然降低，大概需要10分钟，你的肚子就会从饱变成空的。  
 The fullness of your stomach will naturally decrease, and it takes about 10 minutes for your stomach to go from full to empty.
 
-此外，你可以将其他人嘴里的食物咬到自己的嘴里。  
+此外，你可以将其他人嘴里的食物咬到自己的嘴里。[[P]](#物品权限--item-permission)  
 In addition, you can bite food from other people's mouths into your own.
 
-你也可以把嘴里的食物喂到其他人嘴里。  
+你也可以把嘴里的食物喂到其他人嘴里。[[P]](#物品权限--item-permission)  
 You can also feed food from your mouth to other people's mouths.
 
-你也可以把手里的食物塞进别人的嘴里。  
+你也可以把手里的食物塞进别人的嘴里。[[P]](#物品权限--item-permission)  
 You can also stuff food from your hands into other people's mouths.
 
 ### “食物”相关 / "Food" Related
 
-你可以舔干净对方身体部位的溅射液体。  
+你可以舔干净对方身体部位的溅射液体。[[P]](#物品权限--item-permission)  
 You can lick off splattered liquids from other people's body parts.
 
 此动作包括脸、胸口、肚子等多个部位，对应溅射液体的多个位置。  
@@ -52,7 +52,7 @@ Licking off the liquid in this way will remove the splattered liquid display fro
 
 ### 剪刀相关 / Scissors Related
 
-你可以用剪刀移除对方穿着的衣物。  
+你可以用剪刀移除对方穿着的衣物。[[P]](#物品权限--item-permission)  
 You can use scissors to remove the clothing worn by others.
 
 动作位置与衣物对照关系如下：  
@@ -69,7 +69,13 @@ The correspondence between action positions and clothing is as follows:
 | 脚踝 | ankles    | 袜子       | socks      |
 | 脚   | feet      | 鞋子       | shoes      |
 
+
+## 物品权限 / Item Permission
+
+[[P]](#物品权限--item-permission)：此动作必须有相关物品权限才能生效。This action requires relevant item permissions to take effect.
+
 ---
+
 
 ## 链接分享 / Link Sharing
 
