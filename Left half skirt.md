@@ -27,8 +27,8 @@ You can eat food such as lollipops, grilled fish, chicken legs, fried buns, and 
 吃掉食物会填充肚子，在吃饱之后就不能继续吃了。  
 Eating food will fill your stomach, and you can't continue eating after you're full.
 
-肚子的填满程度会自然降低，大概需要10分钟，你的肚子就会从饱变成空的。  
-The fullness of your stomach will naturally decrease, and it takes about 10 minutes for your stomach to go from full to empty.
+肚子的填满程度会自然降低，大概需要10分钟，你的肚子就会从饱变成空的。这个机制是为了表现一种，“吃东西不能吃太快”的感觉。  
+The fullness of your stomach will naturally decrease, and it takes about 10 minutes for your stomach to go from full to empty. This mechanism is designed to convey a sense of "you can't eat too quickly."
 
 此外，你可以将其他人嘴里的食物咬到自己的嘴里。[[P]](#物品权限--item-permission)  
 In addition, you can bite food from other people's mouths into your own.
