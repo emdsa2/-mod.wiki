@@ -74,8 +74,8 @@ Removing the "Grabbed Trolley" item will make the other person leave your back.
 
 ## 托盘互动 / Tray Interactions
 
-现在你可以将物品放在托盘上，或者从托盘上取下物品。  
-Now you can place items on the tray, or take items off the tray.  
+现在你可以将手持的物品放在托盘上，或者从托盘上取下物品抓在手中。  
+Now you can place items you are holding on the tray, or take items off the tray and hold them in your hand.
 
 支持的物品包括：曲奇、玻璃杯饮料。  
 Supported items include: cookies, glass cup drinks.  
