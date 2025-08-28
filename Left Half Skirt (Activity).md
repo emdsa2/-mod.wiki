@@ -153,7 +153,7 @@ Other usable items include: **"teddy bear suit"**, **"fox doll"**, **"potato"**,
 
 - 仅在登录时选择中文或繁体中文时，会启用这些翻译。  
   These translations will only be enabled when Chinese or Traditional Chinese is selected at login.
-  - 如果翻译没有启动，你甚至不会加载相关js脚本！不用担心这会影响性能！
+  - 如果翻译没有启动，你甚至不会加载相关js脚本！不用担心这会影响性能！  
     If the translation is not enabled, you won't even load the related js script! Don't worry, this won't affect performance if not activated!
 
 - 如果发现翻译错误或遗漏，可以在以下渠道反馈：  
