@@ -71,20 +71,3 @@ You will appear behind the other person, as if pushing them. The other person wi
 
 移除 “抓住的推车” 物品会让对方离开你的身后。  
 Removing the "Grabbed Trolley" item will make the other person leave your back.
-
-## 托盘互动 / Tray Interactions
-
-现在你可以将手持的物品放在托盘上，或者从托盘上取下物品抓在手中。  
-Now you can place items you are holding on the tray, or take items off the tray and hold them in your hand.
-
-支持的物品包括：曲奇、玻璃杯饮料。  
-Supported items include: cookies, glass cup drinks.  
-
-不同于使用托盘的菜单放置物品，使用动作放置物品时，制作物品信息、颜色等会被保留。  
-Unlike placing items using the tray menu, using actions to place items will retain the crafted item information, color, etc.
-
-当你使用动作将物品从托盘上取回，你会拿到一个有原来的制作信息、颜色等的物品。  
-When you use actions to take items off the tray, you will receive an item with the original crafting information, color, etc.
-
-如果托盘上有很多个物品，拿取物品是随机的，你可以这样与朋友来一场真心话大冒险。  
-If there are many items on the tray, taking items will be random, and you can use this to play a game of truth or dare with your friends.

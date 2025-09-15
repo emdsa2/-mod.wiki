@@ -35,7 +35,7 @@ However, we have added a menu for EchoV1 that allows you to force the resources 
 
 ## 额外的服装槽位 / Additional clothing slots
 
-注意：这个只能装了插件的相互看见
+注意：这个只能装了插件的相互看见  
 Note: This can only be seen by those with the plugin installed
 
 ![](https://emdsa2.github.io/-mod/wiki/新的服装槽位.png)  
